@@ -1,0 +1,105 @@
+/* P{
+    font-family: 'Courier New','Courier New', Courier, monospace;
+    font-size: medium;
+    font-style: italic;
+    background-color: bisque;
+    border: 1px solid black;
+}
+.header{
+    background-color: aquamarine;
+}
+#h2{
+    color: blue;
+}
+h1, h2,p { color: purple;
+padding: 20px;
+margin: 10px;
+border: 2px solid black
+ }
+a:hover{ color: green}
+p::first-letter { font-size: 2em; }
+/*
+Element Selector:
+P{
+color:red;
+} --(Styles all <p> elements)
+
+*Class Selector:
+.highlight { color: yellow; }
+* ID Selector: #special { font-weight: bold; }*/ 
+
+body {
+    font-family:'Times New Roman', Times, serif;
+    background-color: aqua;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: blueviolet;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+main{
+    width: 80%;
+    margin: 20px auto;
+}
+
+section {
+    background-color: white;
+    padding: 2px solid black;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color :blue;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+}
+
+P{
+    line-height: 1.6;
+}
+
+ul, ol {
+    line-height: 2;
+}
+
+a{
+    color: blue;
+    
+}
+a:hover {
+    color: red;
+    
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color : #263b03;
+    color: white;
+}
+
+footer {
+    background-color: cornflowerblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
